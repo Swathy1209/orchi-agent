@@ -69,6 +69,32 @@
             margin: 0 auto 3rem auto;
             font-weight: 300;
         }
+        .dashboard-toggle {
+            margin-bottom: 3rem;
+        }
+        .dashboard-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            border: none;
+            border-radius: 12px;
+            padding: 1rem 2rem;
+            color: white;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+        }
+        .dashboard-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+            opacity: 0.9;
+        }
+        .dashboard-icon {
+            font-size: 1.25rem;
+        }
         .skills {
             display: flex;
             flex-wrap: wrap;
@@ -235,6 +261,12 @@
             <div class="hero-badge">Curated Engineering Portfolio</div>
             <h1>swathiga</h1>
             <p class="summary">None</p>
+            <div class="dashboard-toggle">
+                <button class="dashboard-btn" onclick="window.open('../dashboard/index.html', '_blank')">
+                    <span class="dashboard-icon">📊</span>
+                    <span>View Career Analytics Dashboard</span>
+                </button>
+            </div>
             <div class="skills">
                 <span class="skill-badge">Python</span><span class="skill-badge">SQL</span><span class="skill-badge">Machine Learning</span><span class="skill-badge">Pandas</span><span class="skill-badge">NumPy</span><span class="skill-badge">Data Analysis</span><span class="skill-badge">Scikit-learn</span><span class="skill-badge">Statistics</span><span class="skill-badge">Data Visualization</span><span class="skill-badge">Excel</span>
             </div>
